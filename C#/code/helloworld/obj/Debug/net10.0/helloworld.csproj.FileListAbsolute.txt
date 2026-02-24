@@ -1,0 +1,14 @@
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\bin\Debug\net10.0\helloworld.exe
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\bin\Debug\net10.0\helloworld.deps.json
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\bin\Debug\net10.0\helloworld.runtimeconfig.json
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\bin\Debug\net10.0\helloworld.dll
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\bin\Debug\net10.0\helloworld.pdb
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\obj\Debug\net10.0\helloworld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\obj\Debug\net10.0\helloworld.AssemblyInfoInputs.cache
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\obj\Debug\net10.0\helloworld.AssemblyInfo.cs
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\obj\Debug\net10.0\helloworld.csproj.CoreCompileInputs.cache
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\obj\Debug\net10.0\helloworld.dll
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\obj\Debug\net10.0\refint\helloworld.dll
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\obj\Debug\net10.0\helloworld.pdb
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\obj\Debug\net10.0\helloworld.genruntimeconfig.cache
+C:\Users\3zoz\Documents\GitHub\BackEnd\C#\code\helloworld\obj\Debug\net10.0\ref\helloworld.dll
